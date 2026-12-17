@@ -39,6 +39,32 @@ The underlying build engine is buildah. buildah requires write access to the fol
 - `/home/build`
 - `/var/tmp` If this directory does not exist, `build.sh` will try to create it.
 
+## Debugging
+
+### Image pull errors during build
+
+Example error:
+
+```
+Error: creating build container: short-name resolution enforced but cannot prompt without a TTY
+```
+
+This error is reported by buildah when it fails to pull an image referenced in the Dockerfile (e.g. in a `FROM` instruction). The message can be misleading, as the actual cause of the failure is not necessarily related to short-name resolution.
+
+To find the underlying cause, start a shell in the builder image (replace `<version>` with the version used by the failing build, e.g. `1.0.2`):
+
+```sh
+docker run --privileged -it --entrypoint sh --rm ghcr.io/equinor/radix/buildkit-builder:<version>
+```
+
+Inside the container, pull the failing image with debug logging enabled (replace `nginx/nginx-unprivileged:stable-alpine` with the image from the failing build). Redirecting stdin from `/dev/null` simulates the non-TTY environment the build runs in:
+
+```sh
+buildah --log-level=debug pull nginx/nginx-unprivileged:stable-alpine </dev/null
+```
+
+Inspect the debug output for errors to identify the root cause.
+
 ## Development Process
 
 The `radix-buildkit-builder` project follows a **trunk-based development** approach.
