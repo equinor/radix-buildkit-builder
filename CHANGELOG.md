@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.0.3](https://github.com/equinor/radix-buildkit-builder/compare/v1.0.2..v1.0.3) - 2026-12-17
+
+### 🐛 Bug Fixes
+
+- Update buildah config file location in Dockerfile and enhance README with debugging instructions (#37) - ([6128aa2](https://github.com/equinor/radix-buildkit-builder/commit/6128aa2db0154375fb988bef423301047b72c66e)) by @nilsgstrabo in [#37](https://github.com/equinor/radix-buildkit-builder/pull/37)
+
+
 ## [1.0.2](https://github.com/equinor/radix-buildkit-builder/compare/v1.0.1..v1.0.2) - 2026-12-17
 
 ### 🐛 Bug Fixes
