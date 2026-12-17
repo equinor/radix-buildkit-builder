@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.0.2](https://github.com/equinor/radix-buildkit-builder/compare/v1.0.1..v1.0.2) - 2026-12-17
+
+### 🐛 Bug Fixes
+
+- *(chore)* Upgrade to buildah 1.46.1 and jq to 1.8.2 (#32) - ([d01422a](https://github.com/equinor/radix-buildkit-builder/commit/d01422a79541bc9e2ba158695f90d3d3a4cc9479)) by @nilsgstrabo in [#32](https://github.com/equinor/radix-buildkit-builder/pull/32)
+
+
+### ⚙️ Miscellaneous Tasks
+
+- Add skill (#30) - ([efb0e70](https://github.com/equinor/radix-buildkit-builder/commit/efb0e70ef3cde94aa4bc9c609fa7b3877217405e)) by @emirgens in [#30](https://github.com/equinor/radix-buildkit-builder/pull/30)
+
+
 ## [1.0.1](https://github.com/equinor/radix-buildkit-builder/compare/v1.0.0..v1.0.1) - 2026-05-13
 
 ### 🐛 Bug Fixes
